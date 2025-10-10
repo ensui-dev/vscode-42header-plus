@@ -31,9 +31,17 @@ const getCurrentUser = () =>
 /**
  * Return current user mail from config or default value
  */
-const getCurrentUserMail = () =>
-  vscode.workspace.getConfiguration()
-    .get('42header.email') || `${getCurrentUser()}@student.42lisboa.com`
+const getCurrentUserMail = () => {
+  const config = vscode.workspace.getConfiguration()
+  const email = config.get<string>('42header.email')
+
+  if (email) {
+    return email
+  }
+
+  const campus = config.get<string>('42header.campus') || '42.fr'
+  return `${getCurrentUser()}@student.${campus}`
+}
 
 /**
  * Update HeaderInfo with last update author and date, and update filename

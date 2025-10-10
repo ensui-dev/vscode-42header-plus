@@ -1,19 +1,12 @@
 <img
-  src="https://raw.githubusercontent.com/kube/vscode-42header/master/42.png" 
+  src="https://raw.githubusercontent.com/MarioLJFerreira/vscode-42header/master/42.png"
   width=128>
 
-> **Searching for Maintainer.**
-> 
-> This project was done 7 years ago, which is an eternity relative to VSCode Lifespan.
-> I don't have time to maintain this, but I see a lot of people doing Pull Requests for it, or creating issues.
-> 
-> As there are no Unit Tests and no CI/CD, it makes it even harder to check for issues and PRs.
->
-> What I'd like to do is to give ownership to an "official" 42 organization on GitHub, where a group of students could maintain and update this project themselves.
->
-> If you are interested in such a thing, please ping me.
-
 # 42 Header for VSCode
+
+> **This is a maintained fork** of the original [42 Header extension by kube](https://github.com/kube/vscode-42header).
+>
+> This fork includes additional features and improvements while maintaining compatibility with the original extension.
 
 This extension provides the 42 header integration in VS Code.
 
@@ -56,14 +49,43 @@ To override these values, specify these properties in *User Settings* :
 ```ts
 {
   "42header.username": string,
-  "42header.email": string
+  "42header.email": string,
+  "42header.campus": string  // Select your 42 campus for automatic email domain
 }
 ```
+
+### Campus Selection (New in v0.42.8)
+
+You can now select your 42 campus from a dropdown list, and the extension will automatically generate your email as `username@student.{campus}`.
+
+**Supported campuses include:**
+- 🇵🇹 Portugal: `42lisboa.com`, `42porto.com`
+- 🇫🇷 France: `42.fr`, `42lyon.fr`, `42mulhouse.fr`, `42perpignan.fr`
+- 🇪🇸 Spain: `42barcelona.com`, `42madrid.com`, `42malaga.com`, `42urduliz.com`
+- 🇩🇪 Germany: `42berlin.de`, `42heilbronn.de`, `42wolfsburg.de`
+- 🇮🇹 Italy: `42firenze.it`, `42roma.it`
+- 🇳🇱 Netherlands: `codam.nl`
+- 🇲🇦 Morocco: `1337.ma`
+- And 25+ more campuses worldwide!
+
+**To configure:**
+1. Open VSCode Settings (<kbd>Ctrl/Cmd</kbd> + <kbd>,</kbd>)
+2. Search for "42header"
+3. Select your campus from the dropdown
+
+**Note:** Setting `42header.email` manually will override the campus-based email.
+
+### Customize Keybinding (New in v0.42.8)
+
+You can easily change the keyboard shortcut:
+1. Open Command Palette (<kbd>F1</kbd>)
+2. Type "42 Header: Change Keybinding"
+3. Set your preferred shortcut
 
 
 ## Issues
 
-In case of a bug, or missing feature, please create a [Github Pull Request](https://github.com/kube/vscode-42header/pulls).
+In case of a bug, or missing feature, please create a [Github Pull Request](https://github.com/MarioLJFerreira/vscode-42header/pulls).
 
 ## License
 
