@@ -1,10 +1,19 @@
 # Changelog
 
-All notable changes to the "42header" extension will be documented in this file.
+All notable changes to the "42 Header+" extension will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-> **Note:** This is a maintained fork of the [original extension by kube](https://github.com/kube/vscode-42header).
+> **Note:** This is an enhanced fork of the [original 42 Header extension by kube](https://github.com/kube/vscode-42header).
+
+## [0.42.10] - 2025-10-11
+
+### Changed
+- **Project Renamed**: "42header" → "42 Header+" (package: `42header-plus`)
+  - New repository: https://github.com/MarioLJFerreira/vscode-42header-plus
+  - Enhanced branding to reflect additional features
+  - Updated all documentation and URLs
+  - **Note**: Version scheme remains 0.42.x to maintain consistency with original project
 
 ## [0.42.9] - 2025-10-11
 

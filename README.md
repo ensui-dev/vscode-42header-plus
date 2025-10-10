@@ -1,14 +1,14 @@
 <img
-  src="https://raw.githubusercontent.com/MarioLJFerreira/vscode-42header/master/42.png"
+  src="https://raw.githubusercontent.com/MarioLJFerreira/vscode-42header-plus/master/42.png"
   width=128>
 
-# 42 Header for VSCode
+# 42 Header+ for VSCode
 
-> **This is a maintained fork** of the original [42 Header extension by kube](https://github.com/kube/vscode-42header).
+> **This is an enhanced fork** of the original [42 Header extension by kube](https://github.com/kube/vscode-42header).
 >
-> This fork includes additional features and improvements while maintaining compatibility with the original extension.
+> **42 Header+** adds campus selection, customizable keybindings, comprehensive testing, and modern CI/CD workflows while maintaining full compatibility with the original extension.
 
-This extension provides the 42 header integration in VS Code.
+This extension provides the 42 header integration in VS Code with enhanced features.
 
 ```bash
 # **************************************************************************** #
@@ -28,8 +28,10 @@ This extension provides the 42 header integration in VS Code.
 
 Launch Quick Open with <kbd>⌘</kbd>+<kbd>P</kbd> and enter
 ```
-ext install 42header
+ext install 42header-plus
 ```
+
+Or search for "42 Header+" in the VSCode Extensions marketplace.
 
 ## Usage
 
@@ -127,9 +129,9 @@ This project uses GitHub Actions for continuous integration:
 ## Issues
 
 In case of a bug, or missing feature, please:
-- Check [existing issues](https://github.com/MarioLJFerreira/vscode-42header/issues)
-- Create a [new issue](https://github.com/MarioLJFerreira/vscode-42header/issues/new/choose) with our templates
-- Submit a [Pull Request](https://github.com/MarioLJFerreira/vscode-42header/pulls)
+- Check [existing issues](https://github.com/MarioLJFerreira/vscode-42header-plus/issues)
+- Create a [new issue](https://github.com/MarioLJFerreira/vscode-42header-plus/issues/new/choose) with our templates
+- Submit a [Pull Request](https://github.com/MarioLJFerreira/vscode-42header-plus/pulls)
 
 ## License
 

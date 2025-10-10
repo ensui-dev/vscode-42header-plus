@@ -1,6 +1,6 @@
-# Contributing to 42 Header
+# Contributing to 42 Header+
 
-Thank you for your interest in contributing to the 42 Header VSCode extension! This document provides guidelines for contributing to the project.
+Thank you for your interest in contributing to the 42 Header+ VSCode extension! This document provides guidelines for contributing to the project.
 
 ## Code of Conduct
 
@@ -10,7 +10,7 @@ By participating in this project, you agree to maintain a respectful and inclusi
 
 ### Reporting Bugs
 
-Before creating bug reports, please check the [existing issues](https://github.com/MarioLJFerreira/vscode-42header/issues) to avoid duplicates.
+Before creating bug reports, please check the [existing issues](https://github.com/MarioLJFerreira/vscode-42header-plus/issues) to avoid duplicates.
 
 When creating a bug report, please include:
 - A clear and descriptive title
@@ -80,8 +80,8 @@ Enhancement suggestions are tracked as GitHub issues. When creating an enhanceme
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MarioLJFerreira/vscode-42header.git
-   cd vscode-42header
+   git clone https://github.com/MarioLJFerreira/vscode-42header-plus.git
+   cd vscode-42header-plus
    ```
 
 2. Install dependencies:
@@ -107,7 +107,7 @@ Enhancement suggestions are tracked as GitHub issues. When creating an enhanceme
 ## Project Structure
 
 ```
-vscode-42header/
+vscode-42header-plus/
 ├── src/
 │   ├── extension.ts      # Extension entry point
 │   ├── header.ts         # Header generation logic
@@ -176,17 +176,27 @@ feat: add support for 42 Tokyo campus
 
 ## Release Process
 
-1. Version is updated in `package.json` following `0.42.x` scheme
+1. Version is updated in `package.json` following **`0.42.x` scheme** (ALWAYS maintain 0.42.x format)
+   - Example: 0.42.9 → 0.42.10 → 0.42.11
+   - Never use 0.43.x or higher - maintain consistency with original project
 2. `CHANGELOG.md` is updated with changes
 3. Tests pass on all platforms
 4. PR is reviewed and approved
 5. Changes are merged to master
 6. New version is published
 
+### Versioning Guidelines
+
+**IMPORTANT**: This project follows the `0.42.x` versioning scheme:
+- ✅ **Correct**: 0.42.8, 0.42.9, 0.42.10, 0.42.11, ...
+- ❌ **Incorrect**: 0.43.0, 1.0.0, 0.50.0
+
+This maintains consistency with the original 42 Header extension and preserves the "42" reference in the version number.
+
 ## Need Help?
 
 - Check the [documentation](README.md)
-- Look at [existing issues](https://github.com/MarioLJFerreira/vscode-42header/issues)
+- Look at [existing issues](https://github.com/MarioLJFerreira/vscode-42header-plus/issues)
 - Ask questions in a new issue with the "question" label
 
 ## License
