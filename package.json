@@ -42,6 +42,10 @@
         "command": "42header.insertHeader",
         "title": "Insert 42 header",
         "when": "editorTextFocus"
+      },
+      {
+        "command": "42header.changeKeybinding",
+        "title": "42 Header: Change Keybinding"
       }
     ],
     "keybindings": [
@@ -56,12 +60,12 @@
   "scripts": {
     "vscode:prepublish": "tsc -p ./",
     "compile": "tsc -watch -p ./",
-    "postinstall": "node ./node_modules/vscode/bin/install"
+    "build": "tsc -p ./"
   },
   "devDependencies": {
-    "@types/node": "^6.0.45",
-    "typescript": "^2.0.3",
-    "vscode": "^1.0.0"
+    "@types/node": "^16.0.0",
+    "@types/vscode": "^1.6.0",
+    "typescript": "^4.9.0"
   },
   "dependencies": {
     "moment": "^2.15.0"

@@ -33,7 +33,7 @@ const getCurrentUser = () =>
  */
 const getCurrentUserMail = () =>
   vscode.workspace.getConfiguration()
-    .get('42header.email') || `${getCurrentUser()}@student.42.fr`
+    .get('42header.email') || `${getCurrentUser()}@student.42lisboa.com`
 
 /**
  * Update HeaderInfo with last update author and date, and update filename
@@ -94,6 +94,14 @@ const insertHeaderHandler = () => {
 }
 
 /**
+ * `changeKeybinding` Command Handler
+ * Opens the keyboard shortcuts editor with a filter for 42header
+ */
+const changeKeybindingHandler = () => {
+  vscode.commands.executeCommand('workbench.action.openGlobalKeybindings', '42header.insertHeader')
+}
+
+/**
  * Start watcher for document save to update current header
  */
 const startUpdateOnSaveWatcher = (subscriptions: vscode.Disposable[]) =>
@@ -122,9 +130,12 @@ const startUpdateOnSaveWatcher = (subscriptions: vscode.Disposable[]) =>
 
 
 export const activate = (context: vscode.ExtensionContext) => {
-  const disposable = vscode.commands
+  const insertHeaderDisposable = vscode.commands
     .registerTextEditorCommand('42header.insertHeader', insertHeaderHandler)
 
-  context.subscriptions.push(disposable)
+  const changeKeybindingDisposable = vscode.commands
+    .registerCommand('42header.changeKeybinding', changeKeybindingHandler)
+
+  context.subscriptions.push(insertHeaderDisposable, changeKeybindingDisposable)
   startUpdateOnSaveWatcher(context.subscriptions)
 }
