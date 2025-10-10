@@ -6,3 +6,8 @@ package-lock.json
 *.log
 .DS_Store
 coverage/
+
+# Personal guides and instructions
+RENAME_GUIDE.md
+PUBLISHING_GUIDE.md
+*_GUIDE.md
