@@ -7,7 +7,8 @@ This guide covers all steps needed to complete the repository rename and set up 
 All code references have been updated:
 - Package name: `42header` → `42header-plus`
 - Display name: `42 Header` → `42 Header+`
-- Extension ID: `kube.42header` → `kube.42header-plus`
+- Publisher: `kube` → `MarioLJFerreira`
+- Extension ID: `kube.42header` → `MarioLJFerreira.42header-plus`
 - All GitHub URLs updated to: `https://github.com/MarioLJFerreira/vscode-42header-plus`
 - Version: `0.42.10` (maintaining 0.42.x scheme)
 

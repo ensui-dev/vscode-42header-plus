@@ -5,12 +5,12 @@ import * as vscode from 'vscode'
 suite('Extension Integration Test Suite', () => {
 
   test('Extension should be present', () => {
-    const extension = vscode.extensions.getExtension('kube.42header-plus')
+    const extension = vscode.extensions.getExtension('MarioLJFerreira.42header-plus')
     expect(extension).to.not.be.undefined
   })
 
   test('Extension should activate', async () => {
-    const extension = vscode.extensions.getExtension('kube.42header-plus')
+    const extension = vscode.extensions.getExtension('MarioLJFerreira.42header-plus')
     await extension?.activate()
     expect(extension?.isActive).to.be.true
   })

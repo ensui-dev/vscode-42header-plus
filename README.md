@@ -28,7 +28,7 @@ This extension provides the 42 header integration in VS Code with enhanced featu
 
 Launch Quick Open with <kbd>⌘</kbd>+<kbd>P</kbd> and enter
 ```
-ext install 42header-plus
+ext install MarioLJFerreira.42header-plus
 ```
 
 Or search for "42 Header+" in the VSCode Extensions marketplace.

@@ -11,6 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 - **Project Renamed**: "42header" → "42 Header+" (package: `42header-plus`)
   - New repository: https://github.com/MarioLJFerreira/vscode-42header-plus
+  - New publisher: MarioLJFerreira
+  - Extension ID: `MarioLJFerreira.42header-plus`
   - Enhanced branding to reflect additional features
   - Updated all documentation and URLs
   - **Note**: Version scheme remains 0.42.x to maintain consistency with original project
