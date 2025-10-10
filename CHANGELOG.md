@@ -6,6 +6,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 > **Note:** This is a maintained fork of the [original extension by kube](https://github.com/kube/vscode-42header).
 
+## [0.42.9] - 2025-10-11
+
+### Added
+- **Comprehensive Test Suite**: Added unit and integration tests with Mocha and Chai
+  - Unit tests for header generation, parsing, and rendering
+  - Integration tests for extension commands and configuration
+  - Test coverage for all major functionality
+- **CI/CD Pipeline**: GitHub Actions workflow for automated testing
+  - Multi-platform testing (Linux, Windows, macOS)
+  - Node.js 18.x and 20.x compatibility testing
+  - Automated linting and security audits
+- **Contribution Guidelines**: Added CONTRIBUTING.md with development guidelines
+- **Issue Templates**: GitHub issue templates for bugs and feature requests
+- **Pull Request Template**: Structured PR template for better collaboration
+
+### Changed
+- Updated TypeScript configuration for better compatibility
+- Improved .gitignore with test and coverage directories
+- Enhanced README with development and testing documentation
+
 ## [0.42.8] - 2025-10-11
 
 ### Added
@@ -20,6 +40,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 - Email configuration description updated to clarify it overrides campus-based email
 - Improved email generation logic with campus support
+- Updated repository URLs to point to fork
+- Added fork attribution in README and LICENSE
 
 ## [0.42.7] - Previous Release
 

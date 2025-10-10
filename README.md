@@ -83,9 +83,53 @@ You can easily change the keyboard shortcut:
 3. Set your preferred shortcut
 
 
+## Development
+
+### Running Tests
+
+This project includes comprehensive unit and integration tests.
+
+```bash
+# Install dependencies
+npm install
+
+# Run all tests
+npm test
+
+# Run only unit tests
+npm run test:unit
+
+# Build the extension
+npm run build
+
+# Lint the code
+npm run lint
+```
+
+### Contributing
+
+We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+Before submitting a PR:
+1. Ensure all tests pass
+2. Add tests for new features
+3. Update documentation
+4. Follow the code style
+
+## CI/CD
+
+This project uses GitHub Actions for continuous integration:
+- ✅ Automated testing on Linux, Windows, and macOS
+- ✅ Node.js 18.x and 20.x compatibility
+- ✅ Security audits
+- ✅ Linting and type checking
+
 ## Issues
 
-In case of a bug, or missing feature, please create a [Github Pull Request](https://github.com/MarioLJFerreira/vscode-42header/pulls).
+In case of a bug, or missing feature, please:
+- Check [existing issues](https://github.com/MarioLJFerreira/vscode-42header/issues)
+- Create a [new issue](https://github.com/MarioLJFerreira/vscode-42header/issues/new/choose) with our templates
+- Submit a [Pull Request](https://github.com/MarioLJFerreira/vscode-42header/pulls)
 
 ## License
 
