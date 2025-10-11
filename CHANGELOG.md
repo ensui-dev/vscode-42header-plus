@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 > **Note:** This is an enhanced fork of the [original 42 Header extension by kube](https://github.com/kube/vscode-42header).
 
+## [0.42.14] - 2025-10-11
+
+### Security
+- **Dependency Update**: Updated moment.js from 2.17.1 to 2.30.1
+  - Fixed RegExp Denial of Service vulnerability (GHSA-446m-mv8f-q348)
+  - Fixed Path Traversal vulnerability (GHSA-8hfj-j24r-96c4)
+
 ## [0.42.13] - 2025-10-11
 
 ### Changed
