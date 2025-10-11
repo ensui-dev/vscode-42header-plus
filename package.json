@@ -14,12 +14,28 @@
   },
   "homepage": "https://github.com/MarioLJFerreira/vscode-42header-plus",
   "license": "MIT",
+  "keywords": [
+    "42",
+    "header",
+    "42network",
+    "school42",
+    "42school",
+    "ecole42",
+    "42header",
+    "code-header",
+    "file-header"
+  ],
   "engines": {
     "vscode": "^1.6.0"
   },
   "categories": [
+    "Formatters",
     "Other"
   ],
+  "galleryBanner": {
+    "color": "#1E1E1E",
+    "theme": "dark"
+  },
   "activationEvents": [
     "*"
   ],
