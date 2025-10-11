@@ -6,10 +6,41 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 > **Note:** This is an enhanced fork of the [original 42 Header extension by kube](https://github.com/kube/vscode-42header).
 
+## [0.42.13] - 2025-10-11
+
+### Changed
+- **Display Name Update**: Changed to "42 Header Plus (Enhanced)" to comply with VSCode Marketplace naming requirements
+- **Header Template Alignment**: Improved whitespace alignment in header template for better visual consistency
+  - Adjusted spacing between filename/author fields and alignment markers
+  - Refined created/updated timestamp field alignment
+
+### Fixed
+- Fixed marketplace publishing conflicts with original extension
+
+## [0.42.12] - 2025-10-11
+
+### Added
+- **Automated Publishing**: GitHub Actions workflow for VSCode Marketplace deployment
+  - Automatic publishing on version tags
+  - Automated .vsix package creation
+  - GitHub releases integration
+
+### Changed
+- Enhanced package.json with marketplace metadata
+  - Added keywords for better discoverability
+  - Added gallery banner configuration
+  - Improved description and categorization
+
+## [0.42.11] - 2025-10-11
+
+### Fixed
+- Version consistency across repository
+- Documentation updates for marketplace preparation
+
 ## [0.42.10] - 2025-10-11
 
 ### Changed
-- **Project Renamed**: "42header" → "42 Header+" (package: `42header-plus`)
+- **Project Renamed**: "42header" → "42 Header Plus" (package: `42header-plus`)
   - New repository: https://github.com/MarioLJFerreira/vscode-42header-plus
   - New publisher: MarioLJFerreira
   - Extension ID: `MarioLJFerreira.42header-plus`

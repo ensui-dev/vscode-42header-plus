@@ -2,11 +2,11 @@
   src="https://raw.githubusercontent.com/MarioLJFerreira/vscode-42header-plus/master/42.png"
   width=128>
 
-# 42 Header+ for VSCode
+# 42 Header Plus (Enhanced) for VSCode
 
 > **This is an enhanced fork** of the original [42 Header extension by kube](https://github.com/kube/vscode-42header).
 >
-> **42 Header+** adds campus selection, customizable keybindings, comprehensive testing, and modern CI/CD workflows while maintaining full compatibility with the original extension.
+> **42 Header Plus (Enhanced)** adds campus selection, customizable keybindings, comprehensive testing, and modern CI/CD workflows while maintaining full compatibility with the original extension.
 
 This extension provides the 42 header integration in VS Code with enhanced features.
 
@@ -31,7 +31,7 @@ Launch Quick Open with <kbd>⌘</kbd>+<kbd>P</kbd> and enter
 ext install MarioLJFerreira.42header-plus
 ```
 
-Or search for "42 Header+" in the VSCode Extensions marketplace.
+Or search for "42 Header Plus (Enhanced)" in the VSCode Extensions marketplace.
 
 ## Usage
 
