@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 > **Note:** This is an enhanced fork of the [original 42 Header extension by kube](https://github.com/kube/vscode-42header).
 
+## [0.42.15] - 2025-10-11
+
+### Performance
+- **Activation Event Optimization**: Changed from `*` to `onStartupFinished`
+  - Significantly improves VSCode startup performance
+  - No longer blocks VSCode startup
+  - Still maintains full functionality including auto-update on save
+  - Follows VSCode best practices for extension activation
+
 ## [0.42.14] - 2025-10-11
 
 ### Security
