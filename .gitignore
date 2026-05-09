@@ -1,0 +1,16 @@
+out
+node_modules
+*.vsix
+.vscode-test/
+package-lock.json
+*.log
+.DS_Store
+coverage/
+
+# Personal guides and instructions
+RENAME_GUIDE.md
+PUBLISHING_GUIDE.md
+RELEASE_GUIDE.md
+GITHUB_SETUP_STEPS.md
+github-branch-protection-ruleset.json
+*_GUIDE.md
