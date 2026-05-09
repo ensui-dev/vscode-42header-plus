@@ -1,18 +1,18 @@
 {
-  "name": "42header-plus",
-  "displayName": "42 Header Plus (Enhanced)",
-  "description": "Enhanced 42 header for VSCode with campus selection and customizable features",
-  "version": "0.42.15",
-  "publisher": "MarioLJFerreira",
+  "name": "42header-multicampus",
+  "displayName": "42 Header Multi-Campus (Community Fork)",
+  "description": "Community-maintained fork of vscode-42header by kube. Adds a 35+ campus picker that auto-derives your student email, a remappable insert shortcut from the Command Palette, and ongoing security/dependency updates.",
+  "version": "0.42.16",
+  "publisher": "ensui-dev",
   "icon": "42.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MarioLJFerreira/vscode-42header-plus"
+    "url": "https://github.com/ensui-dev/vscode-42header-plus"
   },
   "bugs": {
-    "url": "https://github.com/MarioLJFerreira/vscode-42header-plus/issues"
+    "url": "https://github.com/ensui-dev/vscode-42header-plus/issues"
   },
-  "homepage": "https://github.com/MarioLJFerreira/vscode-42header-plus",
+  "homepage": "https://github.com/ensui-dev/vscode-42header-plus",
   "license": "MIT",
   "keywords": [
     "42",
@@ -39,7 +39,7 @@
   "activationEvents": [
     "onStartupFinished"
   ],
-  "main": "./out/src/extension",
+  "main": "./dist/extension.js",
   "contributes": {
     "configuration": {
       "properties": {
@@ -116,7 +116,9 @@
     ]
   },
   "scripts": {
-    "vscode:prepublish": "npm run build",
+    "vscode:prepublish": "npm run bundle",
+    "bundle": "node esbuild.js --production",
+    "bundle:watch": "node esbuild.js --watch",
     "compile": "tsc -watch -p ./",
     "build": "tsc -p ./",
     "pretest": "npm run build",
@@ -132,9 +134,12 @@
     "@types/vscode": "^1.6.0",
     "@vscode/test-cli": "^0.0.12",
     "@vscode/test-electron": "^2.5.2",
+    "@vscode/vsce": "^3.9.1",
     "chai": "^6.2.0",
+    "esbuild": "^0.28.0",
     "glob": "^11.0.3",
     "mocha": "^11.7.4",
+    "ovsx": "^0.10.12",
     "typescript": "^4.9.0"
   },
   "dependencies": {

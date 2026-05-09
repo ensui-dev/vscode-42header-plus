@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 > **Note:** This is an enhanced fork of the [original 42 Header extension by kube](https://github.com/kube/vscode-42header).
 
+## [0.42.16] - 2026-05-09
+
+### Changed
+- **Extension ID renamed** from `ensui-dev.42header-plus` to `ensui-dev.42header-multicampus`. The original ID is locked by the marketplace following an impersonation-policy takedown, so the fork is being relaunched under a new ID. Existing users will need to install the new ID; uninstall the old one if it lingers in your editor.
+- **Marketplace identity**: Display name is now "42 Header Multi-Campus (Community Fork)" with a rewritten description that opens with "Community-maintained fork of vscode-42header by kube".
+- **README**: Restructured to lead with a fork notice, list the specific additions over upstream, and include a side-by-side feature comparison. Addresses VS Marketplace feedback regarding differentiation from the original extension.
+- **Icon**: Replaced with a distinct image (was previously identical to upstream).
+- **`.vscodeignore`**: Now excludes `.github/`, contributor docs, `test.c`, and `node_modules/` entirely.
+- **Build pipeline**: Switched the production build to `esbuild`, which bundles `src/extension.ts` and its only runtime dependency (`moment`) into a single `dist/extension.js`. The published `.vsix` is now ~138 KB (down from ~75 MB / 9,976 files). `tsc` is retained for the test build.
+- **Dev tooling cleanup**: Moved `@vscode/vsce` and `ovsx` from `dependencies` to `devDependencies` — they are publish-time tools, not runtime deps.
+- **Removed `yarn.lock`**: The project now uses `npm` exclusively. Removing the stale `yarn.lock` avoids `vsce` falsely auto-detecting yarn (which would require a `--no-yarn` flag on every publish command).
+
 ## [0.42.15] - 2025-10-11
 
 ### Performance
@@ -57,9 +69,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 - **Project Renamed**: "42header" → "42 Header Plus" (package: `42header-plus`)
-  - New repository: https://github.com/MarioLJFerreira/vscode-42header-plus
-  - New publisher: MarioLJFerreira
-  - Extension ID: `MarioLJFerreira.42header-plus`
+  - New repository: https://github.com/ensui-dev/vscode-42header-plus
+  - New publisher: ensui-dev
+  - Extension ID: `ensui-dev.42header-plus`
   - Enhanced branding to reflect additional features
   - Updated all documentation and URLs
   - **Note**: Version scheme remains 0.42.x to maintain consistency with original project

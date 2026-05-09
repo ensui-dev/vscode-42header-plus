@@ -10,7 +10,7 @@ By participating in this project, you agree to maintain a respectful and inclusi
 
 ### Reporting Bugs
 
-Before creating bug reports, please check the [existing issues](https://github.com/MarioLJFerreira/vscode-42header-plus/issues) to avoid duplicates.
+Before creating bug reports, please check the [existing issues](https://github.com/ensui-dev/vscode-42header-plus/issues) to avoid duplicates.
 
 When creating a bug report, please include:
 - A clear and descriptive title
@@ -80,7 +80,7 @@ Enhancement suggestions are tracked as GitHub issues. When creating an enhanceme
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MarioLJFerreira/vscode-42header-plus.git
+   git clone https://github.com/ensui-dev/vscode-42header-plus.git
    cd vscode-42header-plus
    ```
 
@@ -115,11 +115,27 @@ vscode-42header-plus/
 │   └── test/             # Test files
 │       ├── runTest.ts    # Test runner
 │       └── suite/        # Test suites
+├── dist/                 # Bundled output for publishing (esbuild)
+├── out/                  # tsc output used by the test runner only
+├── esbuild.js            # Production bundler config
 ├── .github/
 │   └── workflows/        # CI/CD workflows
 ├── package.json          # Extension manifest
 └── tsconfig.json         # TypeScript configuration
 ```
+
+## Build Pipeline
+
+There are two parallel build paths and they serve different purposes:
+
+| Command | Tool | Output | Used by |
+|---|---|---|---|
+| `npm run bundle` | esbuild | `dist/extension.js` (single file, ~64 KB, includes `moment`) | Production / `vsce publish` |
+| `npm run build` | tsc | `out/**/*.js` (per-file compile) | Test runner |
+
+`vscode:prepublish` invokes `npm run bundle`, so `vsce publish` produces the bundled artifact automatically. The `main` field in `package.json` points at `dist/extension.js`, so the bundle is what users run.
+
+If you add a new runtime dependency, esbuild will inline it into `dist/extension.js`. Do not add it to `.vscodeignore` exceptions — keep `node_modules/**` excluded entirely.
 
 ## Testing Guidelines
 
@@ -196,7 +212,7 @@ This maintains consistency with the original 42 Header extension and preserves t
 ## Need Help?
 
 - Check the [documentation](README.md)
-- Look at [existing issues](https://github.com/MarioLJFerreira/vscode-42header-plus/issues)
+- Look at [existing issues](https://github.com/ensui-dev/vscode-42header-plus/issues)
 - Ask questions in a new issue with the "question" label
 
 ## License
